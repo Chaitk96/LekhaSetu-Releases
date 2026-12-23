@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 6,
-  "latestVersionName": "2.0",
-  "apkUrl": "https://github.com/Chaitk96/LekhaSetu-Releases/releases/download/v2.0/LekhaSetu-v2.0.apk",
-  "releaseNotes": "• Added Log Out button (keeps local data & trial timer safe)\n• Visible Google Drive / LekhaSetu Backups folder + full readable CSV report\n• Dual Drive scopes (drive.appdata + drive.file) for maximum safety\n• Removed offline backup option & refined Pro Plans reflectiveness",
+  "latestVersionCode": 7,
+  "latestVersionName": "2.1",
+  "apkUrl": "https://github.com/Chaitk96/LekhaSetu-Releases/releases/download/v2.1/LekhaSetu-v2.1.apk",
+  "releaseNotes": "• Added Firebase Performance, Crashlytics & Remote Config\n• Added Appointments tab with Call/WhatsApp & same-day conflict alerts\n• Added Customer PDF upload with WhatsApp & Email sharing\n• Compulsory Gmail login & authorized pradipgurav2020@gmail.com for Pro",
   "mandatory": false
 }

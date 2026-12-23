@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 9,
-  "latestVersionName": "2.3",
-  "apkUrl": "https://github.com/Chaitk96/LekhaSetu-Releases/releases/download/v2.3/LekhaSetu-v2.3.apk",
-  "releaseNotes": "• Added Home Notification Center & 7:00 AM outside-app appointment alerts\n• Added 7:00 AM phone reminders for customer payment due dates\n• Added live Profit & Expense Analysis card in Reports\n• Direct WhatsApp PDF chat redirect & fixed Customers tab label clipping",
+  "latestVersionCode": 10,
+  "latestVersionName": "2.4",
+  "apkUrl": "https://github.com/Chaitk96/LekhaSetu-Releases/releases/download/v2.4/LekhaSetu-v2.4.apk",
+  "releaseNotes": "• AI-Enabled Financial Analytics & Smart Reports\n• Highlighted Electrical Drawing Studio experience\n• Cleaner navigation & faster access to Reports\n• Performance, animations & stability highlights",
   "mandatory": false
 }

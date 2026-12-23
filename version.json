@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 4,
-  "latestVersionName": "1.8",
-  "apkUrl": "https://github.com/Chaitk96/LekhaSetu-Releases/releases/download/v1.8/LekhaSetu-v1.8.apk",
-  "releaseNotes": "• New Green & Gold Pro Plans screen with benefits & offers\n• Animated price-cut reveals (1 Month, 6 Months, 1 Year & Lifetime)\n• Protected payment request form with email confirmation\n• English & Marathi support improvements",
+  "latestVersionCode": 5,
+  "latestVersionName": "1.9",
+  "apkUrl": "https://github.com/Chaitk96/LekhaSetu-Releases/releases/download/v1.9/LekhaSetu-v1.9.apk",
+  "releaseNotes": "• Updated 1-Month Pro Plan (₹1,599 → ₹999) with enhanced 3D reflective glow\n• Added Google Calendar Payment Reminders in Customers\n• Fixed Home bottom-nav responsiveness from Work & Customers\n• Added 3-hour free trial countdown & Pro Plan gate",
   "mandatory": false
 }

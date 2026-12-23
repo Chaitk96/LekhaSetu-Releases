@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 8,
-  "latestVersionName": "2.2",
-  "apkUrl": "https://github.com/Chaitk96/LekhaSetu-Releases/releases/download/v2.2/LekhaSetu-v2.2.apk",
-  "releaseNotes": "• Added Electrical Drawing & Simulation Studio on Home (above Business Overview)\n• Attach Studio PDFs directly to Customer H. PDFs + WhatsApp & Email share\n• Fixed H. PDFs crash on Open / WhatsApp / Email\n• Drawing History, Language moved to Settings & tabs reordered (Home → Appts → Customers)",
+  "latestVersionCode": 9,
+  "latestVersionName": "2.3",
+  "apkUrl": "https://github.com/Chaitk96/LekhaSetu-Releases/releases/download/v2.3/LekhaSetu-v2.3.apk",
+  "releaseNotes": "• Added Home Notification Center & 7:00 AM outside-app appointment alerts\n• Added 7:00 AM phone reminders for customer payment due dates\n• Added live Profit & Expense Analysis card in Reports\n• Direct WhatsApp PDF chat redirect & fixed Customers tab label clipping",
   "mandatory": false
 }

@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 2,
-  "latestVersionName": "1.6",
-  "apkUrl": "https://github.com/Chaitk96/LekhaSetu-Releases/releases/download/v1.6/LekhaSetu-v1.6.apk",
-  "releaseNotes": "• Added UPI Payment QR Code on Tax Invoices\n• Official WhatsApp quick chat integration\n• Master Reset with 2-step confirmation\n• English & Marathi support",
+  "latestVersionCode": 3,
+  "latestVersionName": "1.7",
+  "apkUrl": "https://github.com/Chaitk96/LekhaSetu-Releases/releases/download/v1.7/LekhaSetu-v1.7.apk",
+  "releaseNotes": "• Aligned Appearance section with other cards in Settings\n• Bug fixes and stability improvements",
   "mandatory": false
 }

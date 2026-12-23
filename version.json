@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 5,
-  "latestVersionName": "1.9",
-  "apkUrl": "https://github.com/Chaitk96/LekhaSetu-Releases/releases/download/v1.9/LekhaSetu-v1.9.apk",
-  "releaseNotes": "• Updated 1-Month Pro Plan (₹1,599 → ₹999) with enhanced 3D reflective glow\n• Added Google Calendar Payment Reminders in Customers\n• Fixed Home bottom-nav responsiveness from Work & Customers\n• Added 3-hour free trial countdown & Pro Plan gate",
+  "latestVersionCode": 6,
+  "latestVersionName": "2.0",
+  "apkUrl": "https://github.com/Chaitk96/LekhaSetu-Releases/releases/download/v2.0/LekhaSetu-v2.0.apk",
+  "releaseNotes": "• Added Log Out button (keeps local data & trial timer safe)\n• Visible Google Drive / LekhaSetu Backups folder + full readable CSV report\n• Dual Drive scopes (drive.appdata + drive.file) for maximum safety\n• Removed offline backup option & refined Pro Plans reflectiveness",
   "mandatory": false
 }

@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 3,
-  "latestVersionName": "1.7",
-  "apkUrl": "https://github.com/Chaitk96/LekhaSetu-Releases/releases/download/v1.7/LekhaSetu-v1.7.apk",
-  "releaseNotes": "• Aligned Appearance section with other cards in Settings\n• Bug fixes and stability improvements",
+  "latestVersionCode": 4,
+  "latestVersionName": "1.8",
+  "apkUrl": "https://github.com/Chaitk96/LekhaSetu-Releases/releases/download/v1.8/LekhaSetu-v1.8.apk",
+  "releaseNotes": "• New Green & Gold Pro Plans screen with benefits & offers\n• Animated price-cut reveals (1 Month, 6 Months, 1 Year & Lifetime)\n• Protected payment request form with email confirmation\n• English & Marathi support improvements",
   "mandatory": false
 }

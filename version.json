@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 7,
-  "latestVersionName": "2.1",
-  "apkUrl": "https://github.com/Chaitk96/LekhaSetu-Releases/releases/download/v2.1/LekhaSetu-v2.1.apk",
-  "releaseNotes": "• Added Firebase Performance, Crashlytics & Remote Config\n• Added Appointments tab with Call/WhatsApp & same-day conflict alerts\n• Added Customer PDF upload with WhatsApp & Email sharing\n• Compulsory Gmail login & authorized pradipgurav2020@gmail.com for Pro",
+  "latestVersionCode": 8,
+  "latestVersionName": "2.2",
+  "apkUrl": "https://github.com/Chaitk96/LekhaSetu-Releases/releases/download/v2.2/LekhaSetu-v2.2.apk",
+  "releaseNotes": "• Added Electrical Drawing & Simulation Studio on Home (above Business Overview)\n• Attach Studio PDFs directly to Customer H. PDFs + WhatsApp & Email share\n• Fixed H. PDFs crash on Open / WhatsApp / Email\n• Drawing History, Language moved to Settings & tabs reordered (Home → Appts → Customers)",
   "mandatory": false
 }

@@ -1,7 +1,8 @@
 {
-  "latestVersionCode": 12,
-  "latestVersionName": "2.6",
-  "apkUrl": "https://github.com/Chaitk96/LekhaSetu-Releases/releases/download/v2.6/LekhaSetu-v2.6.apk",
-  "releaseNotes": "• Bright new Sign Up & Free Trial experience\n• Royal Indigo & 3D Gold Pro Plans redesign\n• Highlighted Reports & Profit Analysis banner\n• Enhanced visual polish & stability",
+  "latestVersionCode": 14,
+  "latestVersionName": "2.8",
+  "apkUrl": "https://github.com/Chaitk96/LekhaSetu-Releases/releases/download/v2.8/LekhaSetu-v2.8.apk",
+  "releaseNotes": "• Glowing Sky Blue & 3D Gold Pro Plans & Welcome UI\n• Bright new Sign Up (with animated logo) & Free Trial UI\n• Highlighted Financial Analytics & Reports banners\n• Improved Invoice PDF alignment & enhanced security",
   "mandatory": false
 }
+

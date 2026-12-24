@@ -1,8 +1,9 @@
 {
-  "latestVersionCode": 14,
-  "latestVersionName": "2.8",
-  "apkUrl": "https://github.com/Chaitk96/LekhaSetu-Releases/releases/download/v2.8/LekhaSetu-v2.8.apk",
-  "releaseNotes": "• Glowing Sky Blue & 3D Gold Pro Plans & Welcome UI\n• Bright new Sign Up (with animated logo) & Free Trial UI\n• Highlighted Financial Analytics & Reports banners\n• Improved Invoice PDF alignment & enhanced security",
+  "latestVersionCode": 15,
+  "latestVersionName": "2.9",
+  "apkUrl": "https://github.com/Chaitk96/LekhaSetu-Releases/releases/download/v2.9/LekhaSetu-v2.9.apk",
+  "releaseNotes": "• Renamed app to Lekha-Setu across the app\n• Scrollable, keyboard-safe appointment form\n• High-precision billing, GST & profit calculations\n• Faster performance as your customer list grows",
   "mandatory": false
 }
+
 
